@@ -11,7 +11,7 @@ The full dataset is available for research purposes upon request.
 
 If you use this dataset, please cite:
 
-F. Paolucci, E. Polaini, M. Satler, M. Guaitolini, F. Cugini, A. Sgambelluri, "Cross-layer UAV Dataset for 6G AI-driven Analytics", in Proc. International Conference on Transparent Optical Networks (ICTON), Prague, Czech Republic, 2026.
+F. Paolucci, E. Paolini, M. Satler, M. Guaitolini, F. Cugini, A. Sgambelluri, "Cross-layer UAV Dataset for 6G AI-driven Analytics", in Proc. International Conference on Transparent Optical Networks (ICTON), Prague, Czech Republic, 2026.
 
 ## Overview
 
