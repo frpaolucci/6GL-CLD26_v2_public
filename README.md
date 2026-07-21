@@ -5,10 +5,6 @@ This repository contains scripts, documentation, and example data for the 6GL-CL
 
 The full dataset, including all the tests, missions and data, is available at https://github.com/frpaolucci/6gl-cld26-v2
 
-How to Request the Dataset
-
-The full dataset is available for research purposes upon request.
-
 If you use this dataset, please cite:
 
 F. Paolucci, E. Paolini, M. Satler, M. Guaitolini, F. Cugini, A. Sgambelluri, "Cross-layer UAV Dataset for 6G AI-driven Analytics", in Proc. International Conference on Transparent Optical Networks (ICTON), Prague, Czech Republic, 2026.
